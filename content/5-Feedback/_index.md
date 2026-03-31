@@ -6,13 +6,11 @@ chapter: false
 pre: " <b> 5. </b> "
 ---
 
-During my internship at Amazon Web Services Vietnam Co., Ltd. from September 8, 2025 to December 12, 2025, I had the opportunity to learn, practice, and apply the knowledge acquired in university to a real working environment.
+During this time, I was immersed in a professional environment where I gained hands-on experience with a wide range of AWS services. This experience significantly deepened my understanding of cloud architecture, serverless computing, and infrastructure management, allowing me to strengthen both my technical and practical skills.
 
-Throughout the internship, I gained exposure to AWS services and improved my understanding of cloud computing, AWS architecture, serverless technologies, cloud infrastructure management, and industry best practices. This experience helped me strengthen both my technical foundation and my practical working skills.
+I approached my work with a strong sense of responsibility, always striving to complete my assignments to the best of my ability while collaborating effectively with my colleagues to support our team's goals.
 
-In terms of work attitude, I always tried to complete assigned tasks responsibly, follow workplace regulations, and actively collaborate with colleagues in order to improve work efficiency and team performance.
-
-To provide an objective reflection of my internship period, I would like to evaluate myself based on the following criteria:
+To provide a clear and honest reflection of my journey, I have assessed my performance based on the following criteria:
 
 | No. | Criteria | Description | Good | Fair | Average |
 |-----|----------|-------------|------|------|---------|
@@ -29,10 +27,10 @@ To provide an objective reflection of my internship period, I would like to eval
 | 11 | Contribution To Project/Team | Work effectiveness, improvement ideas, and contribution to the team | * | ☐ | ☐ |
 | 12 | Overall | General evaluation of the entire internship period | ☐ | * | ☐ |
 
-## Areas For Improvement
+## My Development Goals
 
-**Communication Skills**: I need to improve my presentation skills, report my work more clearly, and express ideas more confidently and effectively in both daily communication and professional discussions.
+**Communication**: I am focused on enhancing my ability to present ideas clearly and report on my work more effectively. My goal is to communicate with greater confidence and precision in both team discussions and formal presentations.
 
-**Problem-Solving Ability**: I should further strengthen my analytical thinking, improve my ability to identify problems quickly, and develop more practical and creative solutions when facing challenges.
+**Problem-Solving**: I aim to sharpen my analytical skills to identify issues more quickly and develop creative, practical solutions to the challenges I encounter.
 
-**Contribution To Projects**: I need to enhance my overall work effectiveness, contribute more improvement ideas, and take a more active role in bringing value to the team and organization.
+**Project Impact**: I am committed to increasing my overall effectiveness, proactively contributing innovative ideas, and taking a more significant role in delivering value to my team and the organization.

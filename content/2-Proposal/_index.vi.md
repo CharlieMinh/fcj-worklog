@@ -6,98 +6,73 @@ chapter: false
 pre: " <b> 2. </b> "
 ---
 
-# EV Charging Station Management System
+# Đề xuất: Nền tảng thông minh cho vận hành trạm sạc xe điện
 
-# Nền tảng Full-Stack cho vận hành trạm sạc và thanh toán số
+### 1. Tổng quan
 
-### 1. Tóm tắt điều hành (Executive Summary)
+Tôi đề xuất xây dựng một nền tảng phần mềm hiện đại, tất cả trong một để số hóa và tối ưu hóa cách chúng ta quản lý mạng lưới trạm sạc xe điện. Hệ thống này sẽ xử lý mọi thứ, từ lúc người lái xe đặt chỗ cho đến khi thanh toán hoàn tất, giúp toàn bộ quy trình trở nên liền mạch và hiệu quả.
 
-Hệ thống EV Charging Station Management System là một nền tảng full-stack được thiết kế nhằm hỗ trợ toàn bộ vòng đời vận hành của dịch vụ sạc xe điện, bao gồm cả **xử lý nghiệp vụ backend** và **tương tác người dùng frontend**.
+Nền tảng được thiết kế cho tất cả các bên liên quan:
+- **Người lái xe (Driver)**: Có một ứng dụng thân thiện để tìm trạm, đặt lịch và thanh toán.
+- **Nhân viên vận hành (Staff)**: Có các công cụ mạnh mẽ để quản lý trạm sạc một cách trơn tru.
+- **Quản trị viên (Admin)**: Có một cái nhìn tổng quan để giám sát và kiểm soát toàn bộ mạng lưới.
 
-Hệ thống quản lý các quy trình cốt lõi như tìm kiếm trạm sạc, đặt lịch theo khung giờ, xác nhận booking, theo dõi phiên sạc, tạo hóa đơn, xử lý thanh toán và quản lý tuân thủ người dùng trong một kiến trúc thống nhất.
-
-Ở phía backend, hệ thống được xây dựng trên Spring Boot và tích hợp với hạ tầng cloud. Ở phía frontend, hệ thống cung cấp ứng dụng web theo vai trò (driver, staff, admin) với các luồng nghiệp vụ rõ ràng.
-
-Frontend giao tiếp với backend thông qua lớp API chuẩn hóa sử dụng Axios và JWT, bao phủ nhiều domain như authentication, station discovery, booking, charging session, payment, notification và reporting.
-
-Hệ thống tích hợp VNPay cho thanh toán, AWS S3 và CloudFront cho hosting frontend, Amazon RDS cho lưu trữ dữ liệu, AWS Map cho bản đồ và SMTP cho gửi email.
-
-Giải pháp giúp các đơn vị vận hành trạm sạc số hóa quy trình, nâng cao hiệu quả, chuẩn hóa hệ thống và mang lại trải nghiệm người dùng xuyên suốt.
+Giải pháp này kết nối ứng dụng người dùng với một hệ thống backend mạnh mẽ, chạy trên nền tảng đám mây đáng tin cậy. Bằng cách tích hợp với các dịch vụ hàng đầu như VNPay cho thanh toán và AWS cho hạ tầng, chúng ta có thể mang lại một trải nghiệm chuyên nghiệp, khác biệt.
 
 ---
 
-### 2. Vấn đề (Problem Statement)
+### 2. Thách thức hiện tại
 
-#### Vấn đề hiện tại
+Khi xe điện ngày càng phổ biến, việc quản lý các trạm sạc bằng quy trình thủ công hoặc các hệ thống rời rạc đang trở thành một trở ngại lớn.
 
-Khi số lượng xe điện tăng nhanh, các đơn vị vận hành phải đối mặt với nhiều thách thức:
+Các thách thức chính bao gồm:
+- Người dùng không biết được trạm nào còn trống hay đã hết chỗ.
+- Quy trình đặt lịch và thanh toán còn rườm rà, chậm chạp.
+- Khó thực thi các quy định, chẳng hạn như xử lý xe đỗ quá giờ.
+- Các hệ thống nội bộ không giao tiếp với nhau, gây ra sự thiếu nhất quán và kém hiệu quả.
+- Trải nghiệm người dùng không đồng nhất, gây khó khăn cho cả người lái xe và nhân viên của chúng ta.
 
-- Thiếu khả năng hiển thị trạng thái slot theo thời gian thực
-- Quy trình booking và phiên sạc chưa tối ưu
-- Chậm trễ trong tạo hóa đơn và đối soát thanh toán
-- Khó kiểm soát vi phạm (overstay, misuse)
-- Frontend và backend chưa tích hợp chặt chẽ
-- Trải nghiệm người dùng không đồng nhất giữa các vai trò
-- Phụ thuộc nhiều vào localStorage/sessionStorage
-- API chưa được chuẩn hóa
-
-#### Vấn đề phía frontend
-
-- Logic nghiệp vụ nằm trong page → khó tái sử dụng
-- Gọi API không đồng nhất
-- Thiếu quản lý server state
-- Bundle lớn, polling nhiều → giảm hiệu năng
-- Navigation chưa nhất quán
-
-Nếu không có kiến trúc full-stack chuẩn hóa, hệ thống sẽ khó mở rộng, khó bảo trì và dễ phát sinh lỗi.
+Nếu không có một nền tảng hợp nhất, chúng ta có nguy cơ mất khách hàng vào tay đối thủ và phải đối mặt với chi phí vận hành cao.
 
 ---
 
-#### Giải pháp
+#### Giải pháp: Một nền tảng kỹ thuật số hợp nhất
 
-Giải pháp đề xuất là một **nền tảng full-stack thống nhất**:
+Đề xuất của tôi là xây dựng một nền tảng thông minh duy nhất để giải quyết các vấn đề trên bằng cách kết nối mọi thứ và mọi người.
 
-- Backend trung tâm xử lý toàn bộ nghiệp vụ
-- Frontend theo kiến trúc role-based + domain-based
-- API layer chuẩn hóa
-- Tách module theo domain (auth, booking, charging, payment...)
-- Giảm phụ thuộc browser storage
-- Tối ưu hiệu năng frontend
+Nền tảng này sẽ cung cấp:
+- **Cho người lái xe**: Một ứng dụng web đơn giản, hiện đại để đặt chỗ, quản lý phiên sạc và thanh toán an toàn.
+- **Cho đội ngũ vận hành**: Một bảng điều khiển tập trung để theo dõi trạng thái trạm, quản lý lịch đặt và xử lý sự cố trong thời gian thực.
+- **Cho doanh nghiệp**: Một hệ thống có khả năng mở rộng giúp tự động hóa việc xuất hóa đơn, theo dõi doanh thu và cung cấp dữ liệu quý giá cho sự phát triển trong tương lai.
 
-Chức năng chính:
-
-- Authentication và phân quyền
-- Booking và quản lý slot
-- Quản lý phiên sạc
-- Tạo hóa đơn và thanh toán VNPay
-- Loyalty và compliance
-- Hosting frontend qua S3 + CloudFront
-- API routing qua Nginx
-- Tích hợp bản đồ AWS Map
-- Background jobs
+Các tính năng chính:
+- Xem trạng thái và đặt chỗ trạm sạc theo thời gian thực.
+- Tự động xuất hóa đơn và thanh toán kỹ thuật số qua VNPay.
+- Hệ thống khách hàng thân thiết để tri ân người dùng.
+- Cảnh báo thông minh giúp đội ngũ của chúng ta quản lý mạng lưới hiệu quả.
 
 ---
 
-#### Lợi ích
+#### Lợi ích đầu tư
 
-- **Tăng hiệu suất sử dụng trạm**
-- **Cải thiện trải nghiệm người dùng**
-- **Giảm technical debt**
-- **Dễ mở rộng hệ thống**
-- **Dễ bảo trì**
-- **Tăng độ ổn định**
+Đầu tư vào nền tảng này sẽ mang lại những lợi ích đáng kể:
+- **Khách hàng hài lòng hơn**: Trải nghiệm mượt mà và đáng tin cậy sẽ giữ chân người dùng.
+- **Tăng doanh thu**: Tối ưu hóa lịch đặt chỗ đồng nghĩa với việc phục vụ được nhiều xe hơn mỗi ngày.
+- **Giảm chi phí**: Tự động hóa các tác vụ giúp giảm thiểu công việc thủ công và chi phí quản lý.
+- **Sẵn sàng cho tương lai**: Kiến trúc hiện đại, có thể mở rộng cho phép chúng ta dễ dàng thêm trạm sạc và tính năng mới khi phát triển.
+- **Ra quyết định tốt hơn**: Dữ liệu tập trung cung cấp thông tin chi tiết cần thiết để điều hành kinh doanh hiệu quả hơn.
 
 ---
 
-### 3. Kiến trúc hệ thống (Solution Architecture)
+### 3. Kiến trúc hệ thống
 
-Hệ thống sử dụng kiến trúc **full-stack nhiều lớp**, tách biệt rõ:
+Hệ thống được xây dựng với kiến trúc đa lớp, hiện đại để đảm bảo độ tin cậy, bảo mật và dễ bảo trì.
 
-- Frontend
-- Backend
-- Database
+- **Frontend**: Ứng dụng web thân thiện mà người lái xe và nhân viên tương tác.
+- **Backend**: "Bộ não" của hệ thống, xử lý tất cả logic nghiệp vụ, thanh toán và dữ liệu.
+- **Hạ tầng đám mây**: Được lưu trữ trên Amazon Web Services (AWS) để có độ tin cậy và khả năng mở rộng hàng đầu thế giới.
 
-Người dùng truy cập frontend qua CloudFront (S3). Frontend gọi API qua Axios (JWT). Nginx định tuyến request vào backend Spring Boot. Dữ liệu lưu trên Amazon RDS SQL Server.
+Sự tách biệt rõ ràng này đảm bảo rằng chúng ta có thể cập nhật giao diện người dùng mà không làm gián đoạn các hoạt động của backend và ngược lại, giúp toàn bộ hệ thống trở nên mạnh mẽ và dễ dàng thích ứng hơn trong tương lai.
 
 ![EV Charging System Architecture](/images/2-Proposal/aws-ev-architecture.png)
 

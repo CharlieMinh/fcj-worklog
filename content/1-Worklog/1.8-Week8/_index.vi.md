@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-### Mục tiêu Tuần 8
+### Mục tiêu Tuần 8 của bản thân
 
-Tuần này tập trung vào việc bắt đầu triển khai dự án thực tế bằng cách phát triển mã nguồn và tích hợp các dịch vụ AWS cốt lõi vào hệ thống.
+Trong tuần này, tôi đã tập trung vào việc bắt đầu triển khai dự án thực tế bằng cách phát triển mã nguồn và tích hợp các dịch vụ AWS cốt lõi vào hệ thống.
 
 - **Phát triển dự án**:
   - Bắt đầu code các chức năng chính của dự án
@@ -40,9 +40,9 @@ Tuần này tập trung vào việc bắt đầu triển khai dự án thực t�
 
 ---
 
-### Kết quả đạt được
+### Những thành quả trong tuần
 
-#### Những gì đã hoàn thành
+#### Những gì tôi đã hoàn thành
 
 - Bắt đầu triển khai **mã nguồn thực tế** cho dự án
 - Xây dựng được nền tảng tích hợp giữa **frontend, backend và database**

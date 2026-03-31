@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-### Mục tiêu Tuần 11
+### Mục tiêu Tuần 11 của bản thân
 
-Tuần này tập trung vào kiểm thử tích hợp, tối ưu hiệu năng, xác thực hạ tầng và tăng cường bảo mật cho môi trường production nhằm đảm bảo hệ thống sẵn sàng triển khai.
+Trong tuần này, tôi đã tập trung vào kiểm thử tích hợp, tối ưu hiệu năng, xác thực hạ tầng và tăng cường bảo mật cho môi trường production nhằm đảm bảo hệ thống sẵn sàng triển khai.
 
 - **Kiểm thử tích hợp**:
   - Thực hiện kiểm thử end-to-end toàn hệ thống
@@ -44,9 +44,9 @@ Tuần này tập trung vào kiểm thử tích hợp, tối ưu hiệu năng, x
 
 ---
 
-### Thành tựu Tuần 11
+### Những thành quả trong tuần
 
-#### Những gì đã đạt được
+#### Những gì tôi đã đạt được
 
 - Hoàn thành kiểm thử tích hợp toàn hệ thống
 - Sửa các lỗi quan trọng và tăng độ ổn định

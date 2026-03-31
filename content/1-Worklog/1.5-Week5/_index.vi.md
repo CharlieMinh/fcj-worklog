@@ -6,57 +6,57 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-### Mục tiêu Tuần 5
+### Mục tiêu Tuần 5 của tôi
 
-Tuần này tập trung vào việc chuẩn bị triển khai dự án cuối kỳ, thiết lập môi trường và mở rộng kiến thức thực tế thông qua trao đổi cộng đồng và thử nghiệm dịch vụ AWS.
+Sang tuần 5, giai đoạn học tập qua lab đã khép lại nhường chỗ cho giai đoạn chuẩn bị cho dự án cuối kỳ. Tuần này tôi tập trung vào việc định hình bản vẽ kiến trúc, thiết lập môi trường, và đặc biệt là mở rộng kỹ năng thực chiến bằng cách giao lưu với các kỹ sư trong cộng đồng.
 
-- **Chuẩn bị triển khai dự án**:
-  - Trao đổi và làm việc với các thành viên trong FCJ
-  - Hiểu rõ yêu cầu và định hướng dự án
+- **Khởi động dự án cuối kỳ**:
+  - Trao đổi và họp bàn chiến lược với các thành viên nhóm FCJ.
+  - Phân tích và làm rõ các yêu cầu bài toán để chốt hướng đi.
 
-- **Thiết lập môi trường**:
-  - Nghiên cứu và xây dựng môi trường phù hợp
-  - Chuẩn bị hạ tầng cần thiết cho dự án
+- **Setup môi trường nền tảng**:
+  - Tự tay nghiên cứu để có được bản thiết kế môi trường phù hợp.
+  - Khởi tạo những nền tảng hạ tầng ban đầu để đón nhận dự án.
 
-- **Khám phá dịch vụ AWS**:
-  - Thử nghiệm các dịch vụ AWS liên quan
-  - Tìm giải pháp tối ưu chi phí và hiệu năng
+- **Sandbox & Khám phá dịch vụ mới**:
+  - Chủ động thử nghiệm thêm một số dịch vụ AWS ngoài chương trình để kiểm tra độ tương thích.
+  - Sàng lọc ra các giải pháp có thể tối ưu hiệu suất và chi phí nhất.
 
-- **Tham gia cộng đồng**:
-  - Tham dự sự kiện **AWS re:Invent Recap HCMC (04/02/2026)**
-  - Cập nhật kiến thức và xu hướng mới từ AWS
+- **Tham gia hoạt động cộng đồng**:
+  - May mắn có cơ hội tham dự Offline **AWS re:Invent Recap HCMC (04/02/2026)**.
+  - Đi để lắng nghe, ghi chép lại các case-study và cập nhật các xu hướng Cloud mới nhất.
 
-- **Ôn tập kiến thức**:
-  - Tổng hợp và củng cố kiến thức từ Tuần 1 → 4
+- **Hệ thống hoá kiến thức**:
+  - Đọc lại toàn bộ tài liệu và ghi chú từ Tuần 1 đến Tuần 4.
 
 ---
 
-### Tổng quan công việc
+### Tổng quan các nhiệm vụ đã thực hiện
 
 | Ngày | Nhiệm vụ | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 |:----:|---------|:------------:|:---------------:|-------------------|
-|  2   | **Project Preparation**:<br>- Trao đổi với FCJ<br>- Định hướng dự án | 02/02/2026 | 02/02/2026 | Internal |
-|  3   | **Environment Setup**:<br>- Nghiên cứu môi trường<br>- Chuẩn bị hạ tầng | 03/02/2026 | 03/02/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
-|  4   | **AWS Event**:<br>- Tham dự AWS re:Invent Recap HCMC<br>- Cập nhật kiến thức mới | 04/02/2026 | 04/02/2026 | Event |
-|  5   | **Service Exploration**:<br>- Thử nghiệm dịch vụ AWS<br>- Tối ưu chi phí | 05/02/2026 | 05/02/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
-|  6   | **Review**:<br>- Ôn tập tuần 1-4<br>- Tổng hợp kiến thức | 06/02/2026 | 06/02/2026 | Personal Notes |
+|  2   | **Sơ chế dự án**:<br>- Thảo luận cùng team FCJ<br>- Lấy số liệu chốt tính năng | 02/02/2026 | 02/02/2026 | Nội bộ |
+|  3   | **Setup Infrastructure**:<br>- Phân tích môi trường Cloud<br>- Dựng VPC, Network ban đầu | 03/02/2026 | 03/02/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  4   | **Sự kiện AWS**:<br>- Tham gia AWS re:Invent Recap HCMC<br>- Mở rộng networking | 04/02/2026 | 04/02/2026 | Sự kiện |
+|  5   | **Nghiên cứu thêm giải pháp**:<br>- Dùng thử các tài nguyên mới<br>- Tính toán chi phí dự kiến | 05/02/2026 | 05/02/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  6   | **Ôn tập lý thuyết**:<br>- Giải quyết các "lỗ hổng" W1-W4<br>- Tổng hợp Mindmap | 06/02/2026 | 06/02/2026 | Ghi chú cá nhân |
 
 ---
 
-### Kết quả đạt được
+### Kết quả đạt được của bản thân
 
-#### Những gì đã hoàn thành
+#### Những thành quả trong tuần
 
-- Hiểu rõ hơn định hướng và yêu cầu của **dự án cuối kỳ**
-- Mở rộng kiến thức thông qua trao đổi với cộng đồng **FCJ**
-- Tham gia sự kiện **AWS re:Invent Recap HCMC** và cập nhật xu hướng mới
-- Nghiên cứu và xác định được môi trường triển khai phù hợp
-- Khám phá thêm các dịch vụ AWS giúp tối ưu chi phí
-- Củng cố lại toàn bộ kiến thức từ các tuần trước
+- Định hình được một bức tranh toàn cảnh rất vững chắc cho **ràng buộc, logic và hướng đi dự án**.
+- Cải thiện đáng kể kỹ năng mềm, đặc biệt là teamwork thông qua các buổi họp với **cộng đồng FCJ**.
+- Lĩnh hội được những kinh nghiệm quý giá từ các chuyên gia kiến trúc tham gia **AWS re:Invent Recap HCMC**.
+- Tự tay định hình và chốt lại được thiết kế môi trường cho quá trình deploy chính thức.
+- Nằm lòng các con số liên quan đến **chi phí** sau một loạt các bài khám phá tài nguyên nâng cao.
+- Xâu chuỗi thành công mọi thứ học được từ đầu để tránh bỡ ngỡ vào tuần sau.
 
-#### Tóm tắt định hướng
+#### Tóm tắt các định hướng cho tương lai
 
-- **Dự án**: Xác định rõ kiến trúc và công nghệ sử dụng
-- **Môi trường**: Chuẩn bị sẵn sàng để triển khai
-- **Kiến thức**: Kết hợp lý thuyết + thực tế + cộng đồng
-- **Tối ưu**: Hướng đến hiệu năng và chi phí
+- **Khung dự án**: Đã chốt thành công thiết kế kiến trúc lẫn danh sách công cụ (Technology Stack).
+- **Trạng thái môi trường**: Chờ sẵn các dịch vụ lõi để thực thi code.
+- **Tiếp thu kiến thức**: Tự hào vì đã áp dụng cân bằng giữa lý thuyết, thực hành và học hỏi ngoài đời thực.
+- **Chiến lược phát triển**: Dự án sắp tới sẽ mang yếu tố tối ưu chi phí thấp nhất và thời gian phản hồi tốt nhất.

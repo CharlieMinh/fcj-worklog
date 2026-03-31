@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-### Mục tiêu Tuần 9
+### Mục tiêu Tuần 9 của bản thân
 
-Tuần này tập trung vào việc triển khai thử nghiệm (deploy test) dự án, kiểm tra toàn bộ hệ thống và xử lý lỗi phát sinh trong quá trình phát triển và kiểm thử.
+Trong tuần này, tôi đã tập trung vào việc triển khai thử nghiệm (deploy test) dự án, kiểm tra toàn bộ hệ thống và xử lý lỗi phát sinh trong quá trình phát triển và kiểm thử.
 
 - **Triển khai hệ thống**:
   - Deploy ứng dụng lên môi trường thực tế (EC2)
@@ -43,9 +43,9 @@ Tuần này tập trung vào việc triển khai thử nghiệm (deploy test) d�
 
 ---
 
-### Kết quả đạt được
+### Những thành quả trong tuần
 
-#### Những gì đã hoàn thành
+#### Những gì tôi đã hoàn thành
 
 - Deploy thành công hệ thống lên **Amazon EC2**
 - Kết nối ổn định với các dịch vụ:

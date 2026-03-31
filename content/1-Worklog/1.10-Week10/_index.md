@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-### Week 10 Objectives
+### My Week 10 Objectives
 
-This week focused on completing advanced business features, including the reward points system, violation management, and role-based functionalities to enhance system control and user management.
+This week, I focused on completing advanced business features, including the reward points system, violation management, and role-based functionalities to enhance system control and user management.
 
 - **Reward Points System**:
   - Design and implement point accumulation logic
@@ -43,9 +43,9 @@ This week focused on completing advanced business features, including the reward
 
 ---
 
-### Week 10 Achievements
+### My Week 10 Achievements
 
-#### What was accomplished
+#### What I accomplished
 
 - Successfully implemented the **Reward Points System**
 - Developed a **Violation Management module** with tracking and handling mechanisms

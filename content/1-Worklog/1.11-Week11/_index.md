@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-### Week 11 Objectives
+### My Week 11 Objectives
 
-This week focused on integration testing, performance optimization, infrastructure validation, and production environment hardening to ensure system readiness for deployment.
+This week, I focused on integration testing, performance optimization, infrastructure validation, and production environment hardening to ensure system readiness for deployment.
 
 - **Integration Testing**:
   - Perform end-to-end testing across all modules
@@ -44,9 +44,9 @@ This week focused on integration testing, performance optimization, infrastructu
 
 ---
 
-### Week 11 Achievements
+### My Week 11 Achievements
 
-#### What was accomplished
+#### What I accomplished
 
 - Completed **full integration testing** across all modules
 - Fixed critical bugs and improved system stability

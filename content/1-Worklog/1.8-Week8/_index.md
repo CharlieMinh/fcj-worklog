@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-### Week 8 Objectives
+### My Week 8 Objectives
 
-This week focused on starting the actual project development by writing code and integrating core AWS services into the system.
+This week, I focused on starting the actual project development by writing code and integrating core AWS services into the system.
 
 - **Project Development**:
   - Start coding the main project features
@@ -40,9 +40,9 @@ This week focused on starting the actual project development by writing code and
 
 ---
 
-### Week 8 Achievements
+### My Week 8 Achievements
 
-#### What was accomplished
+#### What I accomplished
 
 - Started the **actual project implementation**
 - Built the initial integration between **frontend, backend, and database**

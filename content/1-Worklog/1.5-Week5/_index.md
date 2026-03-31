@@ -6,57 +6,59 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-### Week 5 Objectives
+### My Week 5 Objectives
 
-This week focused on preparing for the final project implementation, setting up the environment, and expanding practical knowledge through community engagement and AWS service exploration.
+As I entered Week 5, the core objective was transitioning from learning phases to actual project preparation. I focused on setting up environments, engaging with the cloud community, and exploring services in depth.
 
 - **Project Preparation**:
-  - Collaborate with FCJ members
-  - Clarify project requirements and direction
+  - Collaborating and brainstorming closely with my fellow FCJ members.
+  - Formulating clear project requirements, use cases, and technical directions.
 
 - **Environment Setup**:
-  - Research and design project environment
-  - Prepare required infrastructure
+  - Researching best practices to design the project deployment environment.
+  - Provisioning and validating the required baseline infrastructure.
 
 - **AWS Service Exploration**:
-  - Experiment with relevant AWS services
-  - Identify cost-effective solutions
+  - Experimenting with potentially related AWS services for the project.
+  - Analyzing trade-offs to identify cost-effective and scalable solutions.
 
 - **Community Engagement**:
-  - Attend **AWS re:Invent Recap HCMC (04/02/2026)**
-  - Learn about new trends and best practices
+  - Personally attending the **AWS re:Invent Recap HCMC (04/02/2026)**.
+  - Gathering insights on the latest trends, unannounced features, and enterprise best practices.
 
 - **Review & Reinforcement**:
-  - Review knowledge from Week 1–4
+  - Synthesizing all theoretical and practical knowledge gathered from Week 1 to Week 4.
 
 ---
 
 ### Tasks Overview
 
+Here is my schedule for the week:
+
 | Day | Task | Start Date | Completion Date | References |
 | :-: |------|:----------:|:---------------:|------------|
-|  2  | **Project Preparation**:<br>- Discuss with FCJ members<br>- Define project direction | 02/02/2026 | 02/02/2026 | Internal |
-|  3  | **Environment Setup**:<br>- Research environment<br>- Prepare infrastructure | 03/02/2026 | 03/02/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
-|  4  | **AWS Event**:<br>- Attend AWS re:Invent Recap HCMC<br>- Capture insights | 04/02/2026 | 04/02/2026 | Event |
-|  5  | **Service Exploration**:<br>- Test AWS services<br>- Cost optimization research | 05/02/2026 | 05/02/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
-|  6  | **Review**:<br>- Review Week 1–4<br>- Consolidate knowledge | 06/02/2026 | 06/02/2026 | Personal Notes |
+|  2  | **Project Kick-off**:<br>- Collaborative discussion with FCJ<br>- Finalizing project scope | 02/02/2026 | 02/02/2026 | Internal |
+|  3  | **Infrastructure Design**:<br>- Environment drafting<br>- Initializing base infrastructure | 03/02/2026 | 03/02/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  4  | **Community Event**:<br>- Attending AWS re:Invent Recap HCMC<br>- Networking & notes capturing | 04/02/2026 | 04/02/2026 | Event |
+|  5  | **Service Deep-Dive**:<br>- Sandbox testing for services<br>- Cost vs Performance analysis | 05/02/2026 | 05/02/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  6  | **Knowledge Consolidation**:<br>- Comprehensive review of W1-W4<br>- Documentation | 06/02/2026 | 06/02/2026 | Personal Notes |
 
 ---
 
 ### Week 5 Achievements
 
-#### What was accomplished
+#### What I Accomplished
 
-- Gained a clearer understanding of the **final project scope and direction**
-- Expanded knowledge through collaboration with **FCJ community**
-- Attended **AWS re:Invent Recap HCMC** and learned industry insights
-- Researched and defined a suitable deployment environment
-- Explored AWS services for **cost optimization**
-- Reinforced knowledge from previous weeks
+- Pinned down a much clearer understanding of the **final project's scope, constraints, and direction**.
+- Expanded my professional network and knowledge pool by actively collaborating with the **FCJ community**.
+- Expanded my industry awareness by participating directly in the **AWS re:Invent Recap HCMC**, taking back critical insights.
+- Researched, debated, and finally defined a robust architectural environment ready for implementation.
+- Conducted hands-on evaluations of several AWS services, leading to better **cost optimization** decisions for the upcoming build.
+- Successfully consolidated my overall AWS knowledge base, creating personal notes for quick reference.
 
 #### Direction Summary
 
-- **Project**: Defined architecture and technology stack
-- **Environment**: Ready for implementation
-- **Learning**: Combined theory, practice, and community insights
-- **Optimization**: Focused on performance and cost efficiency
+- **Project Foundation**: Finalized the conceptual architecture and selected the core technology stack.
+- **Environment State**: Infrastructure baselines are ready for actual code and logic implementation.
+- **Learning Approach**: Successfully merged theoretical study with lab practices and community insights.
+- **Optimization Strategy**: Aligned project goals strongly with performance efficiency and cost reduction standards.

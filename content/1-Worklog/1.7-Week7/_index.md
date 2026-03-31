@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-### Week 7 Objectives
+### My Week 7 Objectives
 
-This week focused on continuing the new project implementation, including database design, idea development, and initial UI planning. In addition, the team attended a hands-on workshop to expand practical knowledge of observability on AWS.
+This week, I focused on continuing the new project implementation, including database design, idea development, and initial UI planning. In addition, I attended a hands-on workshop to expand my practical knowledge of observability on AWS.
 
 - **Project Idea Development**:
   - Refine the project direction and scope
@@ -43,9 +43,9 @@ This week focused on continuing the new project implementation, including databa
 
 ---
 
-### Week 7 Achievements
+### My Week 7 Achievements
 
-#### What was accomplished
+#### What I accomplished
 
 - Refined the **project idea and implementation direction**
 - Built the foundation for the project’s **database design**

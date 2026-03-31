@@ -44,9 +44,9 @@ This week focused on post-deployment monitoring, performance optimization, bug f
 
 ---
 
-### Week 13 Achievements
+### My Week 12 Achievements
 
-#### What was accomplished
+#### What I accomplished
 
 - Monitored system performance after **official go-live**
 - Identified and resolved initial bugs from real users

@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-### Mục tiêu Tuần 10
+### Mục tiêu Tuần 10 của bản thân
 
-Tuần này tập trung hoàn thiện các tính năng nghiệp vụ nâng cao, bao gồm hệ thống điểm thưởng, quản lý vi phạm và chức năng phân quyền nhằm tăng cường khả năng kiểm soát và quản lý người dùng.
+Trong tuần này, tôi đã tập trung hoàn thiện các tính năng nghiệp vụ nâng cao, bao gồm hệ thống điểm thưởng, quản lý vi phạm và chức năng phân quyền nhằm tăng cường khả năng kiểm soát và quản lý người dùng.
 
 - **Hệ thống điểm thưởng**:
   - Thiết kế và triển khai logic tích điểm
@@ -43,9 +43,9 @@ Tuần này tập trung hoàn thiện các tính năng nghiệp vụ nâng cao, 
 
 ---
 
-### Thành tựu Tuần 10
+### Những thành quả của bản thân trong tuần 10
 
-#### Những gì đã đạt được
+#### Những gì tôi đã đạt được
 
 - Hoàn thành hệ thống **điểm thưởng**
 - Xây dựng module **quản lý vi phạm** đầy đủ

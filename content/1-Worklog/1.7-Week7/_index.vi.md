@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-### Mục tiêu Tuần 7
+### Mục tiêu Tuần 7 của bản thân
 
-Tuần này tập trung vào việc tiếp tục triển khai dự án mới, bao gồm xây dựng cơ sở dữ liệu, phát triển ý tưởng tổng thể và thiết kế giao diện ban đầu cho hệ thống. Bên cạnh đó, nhóm cũng tham gia workshop thực hành để mở rộng kiến thức về giám sát hệ thống trên AWS.
+Trong tuần này, tôi đã tập trung vào việc tiếp tục triển khai dự án mới, bao gồm xây dựng cơ sở dữ liệu, phát triển ý tưởng tổng thể và thiết kế giao diện ban đầu cho hệ thống. Bên cạnh đó, tôi cũng tham gia workshop thực hành để mở rộng kiến thức về giám sát hệ thống trên AWS.
 
 - **Phát triển ý tưởng dự án**:
   - Hoàn thiện định hướng và phạm vi dự án
@@ -43,9 +43,9 @@ Tuần này tập trung vào việc tiếp tục triển khai dự án mới, ba
 
 ---
 
-### Kết quả đạt được
+### Những thành quả trong tuần
 
-#### Những gì đã hoàn thành
+#### Những gì tôi đã hoàn thành
 
 - Hoàn thiện rõ hơn **ý tưởng và định hướng triển khai** cho dự án mới
 - Xây dựng được nền tảng **database design** cho hệ thống

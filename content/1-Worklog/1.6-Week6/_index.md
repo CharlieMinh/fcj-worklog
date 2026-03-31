@@ -6,65 +6,68 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-### Week 6 Objectives
+### My Week 6 Objectives
 
-This week focused on learning and practicing relational databases using SQL Server, including schema design, data operations, and performance evaluation.
+In Week 6, my objective was to understand the nuances of working with relational database systems, specifically utilizing Microsoft SQL Server. The goal was to cover modern database architecture from scratch, executing data queries to testing query latency.
 
-- **SQL Server Fundamentals**:
-  - Databases, tables, rows, columns
-  - Primary keys and foreign keys
-  - Schema design
+- **Mastering SQL Server Fundamentals**:
+  - Understanding structural components: databases, tables, rows, and columns.
+  - Using constraints accurately via primary keys and foreign keys.
+  - Approaching logic-first schema design.
 
-- **Database Setup**:
-  - Create databases and tables
-  - Configure constraints
+- **Initial Database Setup**:
+  - Creating relational databases and configuring appropriate table layouts.
+  - Implementing rules to preserve data integrity (constraints).
 
-- **CRUD Operations using SQL**:
-  - INSERT
-  - SELECT
-  - UPDATE
-  - DELETE
+- **Conducting CRUD Operations via SQL**:
+  - Writing functional code for Data Manipulation:
+    - INSERT (Creating new entries)
+    - SELECT (Retrieving specifics)
+    - UPDATE (Modifying sets)
+    - DELETE (Safely dropping records)
 
-- **Tools Usage**:
-  - SQL Server Management Studio (SSMS) / Azure Data Studio
-  - AWS RDS (SQL Server) or local environment
+- **Handling DB Management Tools**:
+  - Using industry tools like SQL Server Management Studio (SSMS) and Azure Data Studio.
+  - Setting up environments scaling from local localhost to AWS RDS (SQL Server).
 
-- **Performance Evaluation**:
-  - Query execution time
-  - Basic execution plan analysis
+- **Performance Analytics**:
+  - Keeping track of query execution bounds (speed checking).
+  - Understanding exactly what slowing a data fetch down via execution plans.
 
 ---
 
 ### Tasks Overview
 
+Here is a summary of my tasks for the week:
+
 | Day | Task | Start Date | Completion Date | References |
 | :-: |------|:----------:|:---------------:|------------|
-|  2  | **SQL Server Fundamentals**:<br>- Database, tables, schema<br>- Primary & Foreign Keys | 09/02/2026 | 09/02/2026 | Microsoft Docs |
-|  3  | **Database Setup**:<br>- Create database<br>- Design tables and constraints | 10/02/2026 | 10/02/2026 | Microsoft Docs |
-|  4  | **CRUD Operations**:<br>- INSERT / SELECT / UPDATE / DELETE | 11/02/2026 | 11/02/2026 | Microsoft Docs |
-|  5  | **Tools & Performance**:<br>- SSMS / Azure Data Studio<br>- Query performance & execution plans | 12/02/2026 | 12/02/2026 | Microsoft Docs |
+|  2  | **SQL Core Concepts**:<br>- Theory on DBs, tables<br>- Dissecting Relationships | 09/02/2026 | 09/02/2026 | Microsoft Docs |
+|  3  | **System Builds**:<br>- Constructing DB/Tables<br>- Setting up business constraints | 10/02/2026 | 10/02/2026 | Microsoft Docs |
+|  4  | **Writing Queries**:<br>- Hand-coding CRUD (INSERT, SELECT, UPDATE, DELETE) | 11/02/2026 | 11/02/2026 | Microsoft Docs |
+|  5  | **Profiling & Tuning**:<br>- Connecting SSMS / Data Studio<br>- Digging into Execution Plans | 12/02/2026 | 12/02/2026 | Microsoft Docs |
 
 ---
 
 ### Week 6 Achievements
 
-#### What was accomplished
+#### What I Accomplished
 
-- Successfully created and configured a **SQL Server database**
-- Understood **schema design, primary keys, and foreign keys**
-- Performed full **CRUD operations using SQL queries**
-- Used **SSMS / Azure Data Studio** effectively
-- Worked with **AWS RDS (SQL Server)** or local setup
-- Evaluated **query performance and execution plans**
+- Proud to say I've smoothly launched and custom-made a **complete SQL Server database**.
+- Mastered how systems avoid data anomalies by properly aligning **schema layouts with relational keys**.
+- Demonstrated competence handling backend interactions by repeatedly scripting fast **CRUD manipulations**.
+- Felt very comfortable with professional management interfaces, especially **SSMS and Azure Data Studio**.
+- Extended my knowledge to map connections into the cloud environments like **AWS RDS (for SQL Server)**.
+- Gained a beginner's analytical view after observing **time impacts on execution plans**.
 
 #### Architecture Summary
 
-- **Database**: SQL Server (Relational)
-- **Schema Design**:
-  - Tables + relationships
-  - Primary key / Foreign key
-- **Access Tools**:
-  - SSMS / Azure Data Studio
-- **Performance**:
-  - Query optimization basics
-  - Execution plan analysis
+- **Database Engine**: Microsoft's SQL Server (Relational Type Engine).
+- **Architecture Flow**:
+  - Properly normalized tables and mapped relationships.
+  - Standardized linking via Primary Key to Foreign Key routing.
+- **Access Endpoints**:
+  - IDEs: SSMS and Azure Data Studio.
+- **Testing Standard**:
+  - Foundational logic checks for query speed indexing.
+  - Using standard Execution Plan analysis blocks.

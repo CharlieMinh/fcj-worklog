@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1.13. </b> "
 ---
 
-### Week 13 Objectives
+### My Week 13 Objectives
 
-This week focused on post-deployment monitoring, performance optimization, bug fixing, and gathering user feedback after the system officially went live.
+This week, I focused on post-deployment monitoring, performance optimization, bug fixing, and gathering user feedback after the system officially went live.
 
 - **Post-Deployment Monitoring**:
   - Monitor system performance and uptime
@@ -44,9 +44,9 @@ This week focused on post-deployment monitoring, performance optimization, bug f
 
 ---
 
-### Week 13 Achievements
+### My Week 13 Achievements
 
-#### What was accomplished
+#### What I accomplished
 
 - Monitored system performance after **official go-live**
 - Identified and resolved initial bugs from real users

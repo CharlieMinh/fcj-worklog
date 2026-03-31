@@ -6,40 +6,41 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-### Week 3 Objectives
+### My Week 3 Objectives
 
-This week focused on developing the final project idea and gaining hands-on experience with core AWS services such as EC2, S3, IAM, and RDS. The key objectives included:
+This week, my main focus was on developing the concept for my final project while gaining deeper hands-on experience with core AWS services: EC2, S3, IAM, and RDS. My key objectives included:
 
 - **Final Project Development**:
-  - Brainstorm project ideas
-  - Identify suitable AWS services
-  - Design a preliminary architecture
+  - Brainstorming feasible project ideas.
+  - Identifying and selecting suitable AWS services for the project.
+  - Designing a preliminary system architecture.
 
-- **EC2 Practice**:
-  - Understand EC2 service
-  - Launch virtual machines
-  - Configure instances
-  - Create and use custom AMIs
+- **EC2 Deep Dive**:
+  - Understanding the nuances of the EC2 service.
+  - Launching and configuring my own virtual machines.
+  - Creating and validating custom AMIs.
 
 - **Access Management & Development Environment**:
-  - Practice IAM Roles
-  - Get familiar with AWS Cloud9
+  - Practicing the implementation of IAM Roles safely.
+  - Exploring and setting up my AWS Cloud9 environment.
 
 - **Storage & Data Management**:
-  - Configure Amazon S3
-  - Manage access and storage features
+  - Configuring Amazon S3 buckets.
+  - Managing object versions and public access securely.
 
-- **Database with RDS**:
-  - Create databases
-  - Manage and operate RDS instances
+- **Database operations with RDS**:
+  - Provisioning relational databases.
+  - Managing and operating RDS instances daily.
 
 - **Review & Reinforcement**:
-  - Review IAM, EC2, S3, RDS
-  - Revisit Week 1 and Week 2 knowledge
+  - Synthesizing knowledge of IAM, EC2, S3, and RDS.
+  - Reviewing foundational concepts learned in Weeks 1 and 2.
 
 ---
 
 ### Tasks Overview
+
+Here is the progress of my tasks for the week:
 
 | Day | Task | Start Date | Completion Date | References |
 | :-: |------|:----------:|:---------------:|------------|
@@ -53,24 +54,24 @@ This week focused on developing the final project idea and gaining hands-on expe
 
 ### Week 3 Achievements
 
-#### What was accomplished
+#### What I Accomplished
 
-- Designed a clear architecture for the **final project**
-- Successfully deployed and managed multiple **EC2 instances**
-- Created and utilized **custom AMIs**
-- Applied **IAM Roles** in real scenarios
-- Became familiar with **AWS Cloud9**
-- Built a **static website on Amazon S3**:
-  - Public access
-  - Versioning
-  - Cross-region replication
-- Created and operated a database using **Amazon RDS**
-- Reinforced knowledge from previous weeks
+- Designed a clear, logical architecture for my **final project**.
+- Gained confidence in deploying and managing multiple **EC2 instances**.
+- Successfully captured an instance state to create and utilize my own **custom AMIs**.
+- Applied **IAM Roles** securely in real-world scenarios.
+- Transitioned some of my workflows to the **AWS Cloud9** IDE.
+- Hosted a **static website on Amazon S3** by utilizing:
+  - Public access policies
+  - Versioning to avoid accidental overrides
+  - Cross-region replication for redundancy
+- Deployed and operated a reliable backend database using **Amazon RDS**.
+- Greatly reinforced my knowledge retained from the previous two weeks.
 
 #### Architecture Summary
 
-- **Compute**: EC2 with custom AMIs
-- **Storage**: S3 (Static Hosting + Versioning + Replication)
-- **Database**: RDS (Managed service)
-- **Access Control**: IAM Roles
-- **Development**: Cloud9
+- **Compute**: Utilized EC2 combined with custom AMIs.
+- **Storage**: Used S3 (Static Hosting + Versioning + Replication).
+- **Database**: Handled relational data via managed RDS.
+- **Access Control**: Handled service-to-service permissions via IAM Roles.
+- **Development**: Integrated seamlessly into Cloud9.

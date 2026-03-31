@@ -6,75 +6,68 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-### Mục tiêu Tuần 1
+### Mục tiêu Tuần 1 của tôi
 
-Tuần này tập trung vào việc làm quen với AWS, thiết lập môi trường ban đầu và xây dựng nền tảng về quản lý tài khoản và chi phí. Các mục tiêu chính bao gồm:
+Trong tuần thực tập đầu tiên, mục tiêu chính của tôi là làm quen với hệ sinh thái AWS, chuẩn bị môi trường lab cá nhân, đồng thời xây dựng kiến thức nền tảng về quản lý chi phí cũng như bảo mật đám mây. Các công việc cần đạt được bao gồm:
 
-- **Tìm hiểu tổng quan AWS**:
-  - Hiểu cách AWS hoạt động và mô hình Cloud
-  - Tìm hiểu các dịch vụ cốt lõi (EC2, S3, IAM, VPC,...)
+- **Nắm bắt nền tảng AWS**:
+  - Tìm hiểu các khái niệm cơ bản về AWS và các mô hình triển khai Cloud.
+  - Khám phá các dịch vụ trọng tâm như EC2, S3, IAM và VPC.
 
-- **Làm quen môi trường lab**:
-  - Hiểu cấu trúc bài lab
-  - Làm quen với quy trình thực hành
+- **Làm quen với môi trường Lab**:
+  - Nắm được cấu trúc tổng thể của các bài thực hành.
+  - Làm quen với luồng công việc để chuẩn bị cho các bài lab sắp tới.
 
-- **Làm việc nhóm**:
-  - Lập nhóm
-  - Làm quen và giao lưu với các thành viên
+- **Làm việc nhóm (Teamwork)**:
+  - Lập nhóm cùng các đồng nghiệp.
+  - Giao lưu, kết nối với các thành viên và thống nhất cách thức làm việc.
 
-- **Thiết lập tài khoản AWS**:
-  - Tạo tài khoản AWS (Free Tier)
-  - Bật **MFA cho Root User**
-  - Tạo IAM User quản trị
-  - Tạo Group và gán quyền Administrator
-  - Làm quen AWS Console
+- **Thiết lập tài khoản và Bảo mật AWS**:
+  - Đăng ký tài khoản AWS cá nhân (sử dụng gói Free Tier).
+  - Tăng cường bảo mật bằng cách bật **MFA cho quyền Root**.
+  - Thiết lập IAM Admin User và tạo Group quản trị viên.
+  - Trải nghiệm và làm quen với giao diện AWS Management Console.
 
-- **Quản lý chi phí với AWS Budgets**:
-  - Tạo Cost Budget
-  - Tạo Usage Budget
-  - Tạo Reservation Budget
-  - Tạo Savings Plans Budget
-  - Cấu hình cảnh báo
-  - Dọn dẹp tài nguyên
+- **Quản lý chi phí qua AWS Budgets**:
+  - Thiết lập Cost Budget, Usage Budget, Reservation và Savings Plans Budget.
+  - Cấu hình cảnh báo chi phí (billing alerts).
+  - Thực hành quy trình dọn dẹp tài nguyên để tránh phát sinh phí.
 
 ---
 
-### Tổng quan công việc
+### Tổng quan các nhiệm vụ đã thực hiện
+
+Dưới đây là tóm tắt các công việc tôi đã làm trong tuần:
 
 | Ngày | Nhiệm vụ | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 |:----:|----------|:------------:|:---------------:|-------------------|
-|  2   | **Tìm hiểu AWS cơ bản**:<br>- Tổng quan AWS<br>- Mô hình Cloud<br>- Các dịch vụ chính | 05/01/2026 | 05/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
-|  3   | **Làm quen Lab**:<br>- Cấu trúc bài lab<br>- Quy trình thực hành | 06/01/2026 | 06/01/2026 | [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/) |
-|  4   | **Làm việc nhóm**:<br>- Lập nhóm<br>- Làm quen thành viên<br>- Định hướng học tập | 07/01/2026 | 07/01/2026 | Nội bộ |
-|  5   | **Thiết lập AWS & IAM**:<br>- Tạo account<br>- Bật MFA<br>- Tạo IAM User + Admin Group<br>- Làm quen Console | 08/01/2026 | 08/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
-|  6   | **AWS Budgets**:<br>- Tạo Cost/Usage/Reservation/Savings Plans Budget<br>- Cấu hình cảnh báo<br>- Dọn dẹp tài nguyên | 09/01/2026 | 09/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  2   | **Nền tảng AWS**:<br>- Tổng quan AWS<br>- Mô hình Cloud<br>- Các dịch vụ chính | 05/01/2026 | 05/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  3   | **Chuẩn bị Lab**:<br>- Cấu trúc các bài thực hành<br>- Quy trình làm lab | 06/01/2026 | 06/01/2026 | [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/) |
+|  4   | **Gắn kết nhóm**:<br>- Lập nhóm<br>- Họp mặt làm quen<br>- Thống nhất mục tiêu chung | 07/01/2026 | 07/01/2026 | Nội bộ |
+|  5   | **Thiết lập AWS & IAM**:<br>- Tạo tài khoản Free Tier<br>- Kích hoạt Root MFA<br>- Khởi tạo IAM User & Admin Group<br>- Làm quen giao diện Console | 08/01/2026 | 08/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  6   | **Theo dõi chi phí**:<br>- Tạo budgets (Cost/Usage/Reservation...)<br>- Thiết lập cảnh báo email<br>- Dọn dẹp tài nguyên dư thừa | 09/01/2026 | 09/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
 
 ---
 
-### Kết quả đạt được
+### Kết quả đạt được của bản thân
 
-#### Những gì đã hoàn thành
+#### Những thành quả trong tuần
 
-- Hiểu rõ tổng quan về **AWS** và các dịch vụ chính
-- Nắm được cách triển khai và thực hành các **bài lab**
-- Tham gia **làm việc nhóm**, kết nối với các thành viên
-- Tạo thành công tài khoản AWS với **Free Tier (~$100 credit)**
-- Bật **MFA cho Root User** để tăng bảo mật
-- Tạo **IAM User riêng** để tránh sử dụng Root Account
-- Làm quen với **AWS Console**
-- Thiết lập **AWS Budgets** để kiểm soát chi phí
-- Cấu hình **cảnh báo chi phí** và dọn dẹp tài nguyên
+- Xây dựng được tư duy và hiểu biết vững vàng về **các khái niệm AWS**.
+- Nắm cách tiếp cận và xử lý **các bài thực hành lab** một cách bài bản.
+- Tham gia thành công vào **nhóm học tập** và bước đầu có sự phối hợp ăn ý.
+- Khởi tạo thành công tài khoản AWS cá nhân kèm theo **credit Free Tier (~$100)**.
+- Bảo mật tài khoản tốt bằng việc kích hoạt **MFA cho quyền Root** và tạo một **IAM User** để sử dụng hàng ngày (thay vì dùng tài khoản Root).
+- Sử dụng thành thạo và điều hướng tốt trên **AWS Management Console**.
+- Thiết lập thành công **AWS Budgets** cùng hệ thống **cảnh báo chi phí**, đồng thời nắm rõ cách xoá bỏ tài nguyên không còn sử dụng.
 
-#### Tóm tắt nguyên tắc
+#### Bài học kinh nghiệm (Best Practices)
 
-- **Bảo mật**:
-  - Không dùng Root cho daily work
-  - Luôn bật MFA
-
-- **Chi phí**:
-  - Theo dõi bằng AWS Budgets
-  - Alert khi vượt ngưỡng
-
-- **Học tập**:
-  - Thực hành lab
-  - Làm việc nhóm
+- **Ưu tiên bảo mật**:
+  - Tuyệt đối không dùng Tài khoản Root cho các thao tác hàng ngày.
+  - Xác thực đa yếu tố (MFA) là yêu cầu bắt buộc.
+- **Kiểm soát chi phí chặt chẽ**:
+  - Luôn giám sát lượng tài nguyên tiêu thụ thông qua AWS Budgets.
+  - Chủ động cài đặt ngưỡng cảnh báo để luôn nằm trong giới hạn Free Tier.
+- **Kỹ năng làm việc**:
+  - Tích cực làm việc nhóm và thực hành (hands-on) là chìa khoá để hiểu sâu hệ thống.

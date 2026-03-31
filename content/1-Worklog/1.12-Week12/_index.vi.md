@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-### Mục tiêu Tuần 12
+### Mục tiêu Tuần 12 của bản thân
 
-Tuần này tập trung triển khai hệ thống lên môi trường production, thiết lập giám sát và chuẩn bị đưa hệ thống vào vận hành chính thức.
+Trong tuần này, tôi đã tập trung triển khai hệ thống lên môi trường production, thiết lập giám sát và chuẩn bị đưa hệ thống vào vận hành chính thức.
 
 - **Triển khai hệ thống**:
   - Deploy hệ thống lên production
@@ -39,9 +39,9 @@ Tuần này tập trung triển khai hệ thống lên môi trường production
 
 ---
 
-### Thành tựu Tuần 12
+### Những thành quả trong tuần
 
-#### Những gì đã đạt được
+#### Những gì tôi đã đạt được
 
 - Triển khai hệ thống thành công lên production
 - Thiết lập hệ thống giám sát và cảnh báo

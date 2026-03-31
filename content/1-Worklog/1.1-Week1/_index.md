@@ -6,75 +6,69 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-### Week 1 Objectives
+### My Week 1 Objectives
 
-This week focused on getting familiar with AWS, setting up the initial environment, and building a foundation in account management and cost control. The key objectives included:
+During my first week of the internship, my primary goal was to get acquainted with the AWS ecosystem, set up my personal lab environment, and establish a strong foundation in cloud cost management and security. The main objectives were:
 
-- **Learn AWS fundamentals**:
-  - Understand how AWS works and cloud deployment models
-  - Explore core services (EC2, S3, IAM, VPC, etc.)
+- **Grasping AWS Fundamentals**:
+  - Learning the core concepts of AWS and various cloud deployment models.
+  - Exploring fundamental services such as EC2, S3, IAM, and VPC.
 
-- **Get familiar with lab environment**:
-  - Understand lab structure
-  - Learn hands-on workflow
+- **Familiarizing with the Lab Environment**:
+  - Understanding the overall structure of the practical labs.
+  - Getting used to the hands-on workflow for upcoming tasks.
 
-- **Team formation**:
-  - Form a team
-  - Get to know teammates and collaborate
+- **Team Building**:
+  - Forming a group with my colleagues.
+  - Getting to know team members and establishing a collaborative workflow.
 
-- **Set up AWS account**:
-  - Create a new AWS account (Free Tier)
-  - Enable **MFA for Root User**
-  - Create IAM Admin User
-  - Create Group with Administrator permissions
-  - Explore AWS Management Console
+- **AWS Account Setup & Security**:
+  - Creating my own AWS account (utilizing Free Tier).
+  - Enhancing security by enabling **MFA for the Root User**.
+  - Setting up an IAM Admin User and creating an Administrator Group.
+  - Navigating and exploring the AWS Management Console.
 
-- **Cost management with AWS Budgets**:
-  - Create Cost Budget
-  - Create Usage Budget
-  - Create Reservation Budget
-  - Create Savings Plans Budget
-  - Configure alerts
-  - Clean up resources
+- **Cost Management via AWS Budgets**:
+  - Setting up Cost and Usage Budgets.
+  - Creating Reservation and Savings Plans Budgets.
+  - Configuring billing alerts to monitor spending.
+  - Practicing resource cleanup procedures.
 
 ---
 
 ### Tasks Overview
 
+Here is a summary of the tasks I completed during the week:
+
 | Day | Task | Start Date | Completion Date | References |
 | :-: |------|:----------:|:---------------:|------------|
-|  2  | **AWS Fundamentals**:<br>- AWS overview<br>- Cloud model<br>- Core services | 05/01/2026 | 05/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
-|  3  | **Lab Introduction**:<br>- Lab structure<br>- Hands-on workflow | 06/01/2026 | 06/01/2026 | [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/) |
-|  4  | **Team Collaboration**:<br>- Form team<br>- Meet members<br>- Align goals | 07/01/2026 | 07/01/2026 | Internal |
-|  5  | **AWS Account & IAM Setup**:<br>- Create AWS account<br>- Enable MFA<br>- Create IAM User & Admin Group<br>- Explore Console | 08/01/2026 | 08/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
-|  6  | **AWS Budgets & Cost Control**:<br>- Create budgets<br>- Configure alerts<br>- Resource cleanup | 09/01/2026 | 09/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  2  | **AWS Basics**:<br>- Overview of AWS<br>- Cloud models<br>- Exploring core services | 05/01/2026 | 05/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  3  | **Lab Preparation**:<br>- Reviewing lab structure<br>- Practicing hands-on workflow | 06/01/2026 | 06/01/2026 | [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/) |
+|  4  | **Team Integration**:<br>- Forming the team<br>- Initial meetings<br>- Aligning common goals | 07/01/2026 | 07/01/2026 | Internal |
+|  5  | **Account & IAM Configuration**:<br>- Registering AWS Free Tier account<br>- Activating Root MFA<br>- Creating IAM identities<br>- Console familiarization | 08/01/2026 | 08/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  6  | **Budget & Cost Tracking**:<br>- Defining budgets<br>- Setting up email alerts<br>- Performing resource cleanup | 09/01/2026 | 09/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
 
 ---
 
 ### Week 1 Achievements
 
-#### What was accomplished
+#### What I Accomplished
 
-- Gained a solid understanding of **AWS fundamentals**
-- Learned how to approach and complete **hands-on labs**
-- Successfully formed a **team** and collaborated with peers
-- Created an AWS account with **Free Tier credits (~$100)**
-- Enabled **MFA for Root User**
-- Created a dedicated **IAM User**
-- Became familiar with the **AWS Console**
-- Configured **AWS Budgets** for cost control
-- Set up **cost alerts** and cleaned up resources
+- Built a solid conceptual understanding of **AWS fundamentals**.
+- Learned the standard approach and workflow for completing **hands-on labs**.
+- Successfully integrated into my **team** and started collaborating effectively.
+- Provisioned my own AWS environment with **Free Tier credits (~$100)**.
+- Secured my account by enabling **MFA for the Root User** and creating a dedicated administrative **IAM User**, ensuring I don't use the root account for daily tasks.
+- Became comfortable navigating the **AWS Management Console**.
+- Successfully configured **AWS Budgets** and **cost alerts** to keep track of any charges, along with learning how to properly tear down resources.
 
-#### Best Practices Summary
+#### Key Takeaways & Best Practices
 
-- **Security**:
-  - Avoid using Root Account daily
-  - Always enable MFA
-
-- **Cost Management**:
-  - Track usage with AWS Budgets
-  - Set alerts for thresholds
-
-- **Learning**:
-  - Hands-on labs
-  - Team collaboration
+- **Security First**:
+  - Never use the Root Account for day-to-day operations.
+  - Multi-Factor Authentication (MFA) is a must-have.
+- **Cost Awareness**:
+  - Always track resource usage with AWS Budgets.
+  - Proactively set alerts to stay within the Free Tier limits.
+- **Workflow**:
+  - Teamwork and hands-on practice are the best ways to tackle challenging labs.

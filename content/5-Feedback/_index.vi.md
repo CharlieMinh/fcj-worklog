@@ -6,13 +6,11 @@ chapter: false
 pre: " <b> 5. </b> "
 ---
 
-Trong thời gian thực tập tại Công ty Amazon Web Services Vietnam Co., Ltd. từ ngày 08/09/2025 đến ngày 12/12/2025, em đã có cơ hội học hỏi, thực hành và vận dụng những kiến thức đã được học tại trường vào môi trường làm việc thực tế.
+Trong suốt thời gian này, tôi đã được làm việc trực tiếp với các dịch vụ của AWS, giúp tôi hiểu sâu hơn về kiến trúc đám mây, serverless và cách quản lý hạ tầng. Trải nghiệm này không chỉ củng cố nền tảng kỹ thuật mà còn rèn luyện cho tôi nhiều kỹ năng thực tế.
 
-Trong suốt quá trình thực tập, em được tiếp cận với các dịch vụ của AWS, từ đó nâng cao hiểu biết về điện toán đám mây, kiến trúc dịch vụ AWS, công nghệ serverless, quản lý hạ tầng cloud và các best practices trong thực tế. Những trải nghiệm này giúp em củng cố cả nền tảng kỹ thuật lẫn kỹ năng làm việc thực tiễn.
+Với tinh thần trách nhiệm, tôi đã luôn nỗ lực hoàn thành tốt các nhiệm vụ được giao và tích cực hợp tác cùng đồng nghiệp để đạt được mục tiêu chung của nhóm.
 
-Về tinh thần làm việc, em luôn cố gắng hoàn thành tốt các nhiệm vụ được giao, tuân thủ nội quy nơi làm việc và chủ động phối hợp với đồng nghiệp để nâng cao hiệu quả công việc cũng như hiệu quả làm việc nhóm.
-
-Để phản ánh khách quan quá trình thực tập của mình, em xin tự đánh giá dựa trên các tiêu chí sau:
+Để nhìn lại hành trình của mình một cách khách quan, tôi xin tự đánh giá quá trình thực tập dựa trên các tiêu chí dưới đây:
 
 | STT | Tiêu chí | Mô tả | Tốt | Khá | Trung bình |
 |-----|----------|-------|-----|-----|------------|
@@ -29,10 +27,10 @@ Về tinh thần làm việc, em luôn cố gắng hoàn thành tốt các nhi�
 | 11 | Mức Độ Đóng Góp Cho Dự Án/Nhóm | Hiệu quả công việc, ý tưởng cải tiến và sự đóng góp cho tập thể | * | ☐ | ☐ |
 | 12 | Tổng Thể | Đánh giá chung toàn bộ quá trình thực tập | ☐ | * | ☐ |
 
-## Những Điểm Cần Cải Thiện
+## Mục tiêu phát triển của bản thân
 
-**Kỹ Năng Giao Tiếp**: Em cần cải thiện khả năng thuyết trình, báo cáo công việc rõ ràng hơn và diễn đạt ý tưởng một cách tự tin, hiệu quả hơn trong cả giao tiếp hằng ngày lẫn môi trường chuyên môn.
+**Về kỹ năng giao tiếp**: Tôi sẽ tập trung vào việc cải thiện khả năng trình bày ý tưởng và báo cáo công việc một cách mạch lạc hơn. Mục tiêu của tôi là giao tiếp tự tin và chính xác hơn trong các buổi thảo luận nhóm cũng như trong các bài thuyết trình chuyên môn.
 
-**Kỹ Năng Giải Quyết Vấn Đề**: Em cần rèn luyện thêm tư duy phân tích, nâng cao khả năng nhận diện vấn đề nhanh chóng và đưa ra các giải pháp thực tế, sáng tạo hơn khi gặp khó khăn.
+**Về khả năng giải quyết vấn đề**: Tôi mong muốn rèn luyện tư duy phân tích sắc bén hơn để có thể nhận diện vấn đề nhanh chóng và đề xuất các giải pháp sáng tạo, thực tế cho những thách thức gặp phải.
 
-**Mức Độ Đóng Góp Cho Dự Án**: Em cần nâng cao hiệu quả công việc, đóng góp nhiều sáng kiến cải tiến hơn và chủ động hơn trong việc tạo ra giá trị cho nhóm cũng như tổ chức.
+**Về sự đóng góp cho dự án**: Tôi cam kết nâng cao hiệu quả công việc, chủ động đóng góp nhiều ý tưởng mới và đảm nhận vai trò lớn hơn trong việc mang lại giá trị cho đội nhóm và tổ chức.

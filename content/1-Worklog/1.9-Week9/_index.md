@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-### Week 9 Objectives
+### My Week 9 Objectives
 
-This week focused on test deployment, end-to-end system validation, and fixing issues discovered during implementation and testing.
+This week, I focused on test deployment, end-to-end system validation, and fixing issues discovered during implementation and testing.
 
 - **System Deployment**:
   - Deploy the application to a real environment on EC2
@@ -43,9 +43,9 @@ This week focused on test deployment, end-to-end system validation, and fixing i
 
 ---
 
-### Week 9 Achievements
+### My Week 9 Achievements
 
-#### What was accomplished
+#### What I accomplished
 
 - Successfully deployed the application to **Amazon EC2**
 - Verified stable connections with:

@@ -1,4 +1,4 @@
-baseURL = "https://quangvmzu.github.io/fcj-workshop/"
+baseURL = "https://github.com/CharlieMinh/fcj-worklog.git"
 relativeURLs = true
 canonifyURLs = true
 publishDir = "docs"
@@ -18,7 +18,7 @@ home = [ "HTML", "RSS", "JSON"]
   # Git hub repo link
   editURL = ""
   description = ""
-  author = "vminhquang05@gmail.com"
+  author = "Phạm Văn Minh <Phamvanminh150204@gmail.com>"
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false

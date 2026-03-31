@@ -6,84 +6,79 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-### Week 4 Objectives
+### My Week 4 Objectives
 
-This week focused on operating systems in a production-ready environment, covering automation, security, reliability, performance, and cost optimization based on the AWS Well-Architected Framework.
+This week, I focused on operating systems in a production-ready environment. I aimed to understand and deploy concepts based on the AWS Well-Architected Framework: automation, security, reliability, performance, and cost optimization.
 
 - **Operational Excellence**:
-  - Automate tasks using AWS Lambda (EC2 shutdown, Slack notifications)
-  - Build monitoring systems with CloudWatch and Grafana
-  - Manage EC2 resources using Tags
-  - Automate operations with AWS Systems Manager
+  - Automating daily tasks using AWS Lambda (e.g., auto-shutdown for EC2, Slack alert integrations).
+  - Building customized monitoring dashboards utilizing CloudWatch and Grafana.
+  - Applying systematic EC2 resource management using Tags.
+  - Automating patching and operations with AWS Systems Manager.
 
 - **Security**:
-  - Apply IAM Permission Boundaries
-  - Audit security using AWS Security Hub
-  - Protect applications with AWS WAF
+  - Utilizing IAM Permission Boundaries to delegate administration safely.
+  - Auditing and monitoring security posture via AWS Security Hub.
+  - Protecting web applications from exploits by deploying AWS WAF.
 
 - **Reliability**:
-  - Implement backup strategies with AWS Backup
-  - Connect VPCs via VPC Peering
-  - Centralize networking using Transit Gateway
+  - Implementing robust disaster recovery strategies using AWS Backup.
+  - Interconnecting multiple separate VPCs smoothly via VPC Peering.
+  - Centralizing network structures by experimenting with AWS Transit Gateway.
 
 - **Performance Efficiency**:
-  - Containerize applications with Docker and deploy on ECS
-  - Build CI/CD pipelines using CodePipeline
-  - Use File Storage Gateway for scalable storage
+  - Containerizing legacy applications with Docker and deploying them gracefully onto ECS.
+  - Setting up automated CI/CD pipelines through CodePipeline.
+  - Integrating scalable, hybrid storage architectures using File Storage Gateway.
 
 - **Cost Optimization**:
-  - Apply Savings Plans and Reserved Instances
-  - Perform EC2 right-sizing
-  - Visualize and monitor cost usage
+  - Analyzing usage to apply Savings Plans and Reserved Instances effectively.
+  - Conducting EC2 right-sizing based on performance metrics.
+  - Visualizing and managing my infrastructure bills to avoid overspending.
 
 ---
 
 ### Tasks Overview
 
+Here is the progress of my tasks for the week:
+
 | Day | Task | Start Date | Completion Date | References |
 | :-: |------|:----------:|:---------------:|------------|
-|  2  | **Automation & Monitoring**:<br>- AWS Lambda<br>- CloudWatch + Grafana<br>- EC2 Tagging<br>- Systems Manager | 26/01/2026 | 26/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
-|  3  | **Security**:<br>- IAM Permission Boundary<br>- Security Hub<br>- AWS WAF | 27/01/2026 | 27/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
-|  4  | **Reliability**:<br>- AWS Backup<br>- VPC Peering<br>- Transit Gateway | 28/01/2026 | 28/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
-|  5  | **Performance**:<br>- Docker + ECS<br>- CodePipeline<br>- File Storage Gateway | 29/01/2026 | 29/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
-|  6  | **Cost Optimization**:<br>- Savings Plans<br>- Reserved Instances<br>- Cost Visualization | 30/01/2026 | 30/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  2  | **Automation & Monitoring**:<br>- Writing Lambda functions<br>- Grafana Dashboards<br>- Tagging strategies<br>- Exploring Systems Manager | 26/01/2026 | 26/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  3  | **Security Implementation**:<br>- IAM Permission Boundaries<br>- Setting up Security Hub<br>- WAF Rule definitions | 27/01/2026 | 27/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  4  | **Reliability Engineering**:<br>- AWS Backup Vaults<br>- VPC Peering configuration<br>- Transit Gateway setup | 28/01/2026 | 28/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  5  | **Performance Tuning**:<br>- Containerizing with Docker<br>- Deploying to ECS<br>- CI/CD via CodePipeline | 29/01/2026 | 29/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
+|  6  | **Cost Control**:<br>- Savings Plans/RI analysis<br>- Rightsizing EC2<br>- Building Cost Dashboards | 30/01/2026 | 30/01/2026 | [AWS Docs](https://cloudjourney.awsstudygroup.com/) |
 
 ---
 
 ### Week 4 Achievements
 
-#### What was accomplished
+#### What I Accomplished
 
-- Automated operations:
-  - Automated EC2 shutdown and notifications using Lambda
-  - Built monitoring dashboards with CloudWatch and Grafana
-  - Managed resources using Tags and Systems Manager
-
-- Enhanced security:
-  - Implemented **IAM Permission Boundaries**
-  - Deployed **AWS WAF**
-  - Audited security with **Security Hub**
-
-- Improved reliability:
-  - Implemented automated backups with **AWS Backup**
-  - Ensured stable networking via **VPC Peering** and **Transit Gateway**
-
-- Optimized performance:
-  - Deployed containerized applications using **Docker + ECS**
-  - Built CI/CD pipelines
-
-- Optimized cost:
-  - Applied **Savings Plans / Reserved Instances**
-  - Performed **EC2 right-sizing**
-  - Monitored and visualized cost usage
+- Mastered automation for daily cloud operations:
+  - Wrote Lambda functions to turn off unused EC2 instances at night.
+  - Built comprehensive observability dashboards chaining CloudWatch and Grafana.
+  - Simplified fleet management using AWS Systems Manager.
+- Greatly enhanced system security:
+  - Restricted blast radiuses utilizing **IAM Permission Boundaries**.
+  - Protected web endpoints efficiently using **AWS WAF**.
+- Improved system reliability and redundancy:
+  - Set up automated lifecycle policies via **AWS Backup**.
+  - Solidified and centralized networking via **Transit Gateway**.
+- Optimized workload performance:
+  - Successfully containerized and orchestrated a test app on **Docker + ECS**.
+  - Deployed my first automated CI/CD pipeline using AWS Code services.
+- Managed costs effectively:
+  - Handled my instance sizes using **EC2 right-sizing**.
+  - Applied fundamental strategies for Reserved Instances.
 
 #### Architecture Summary
 
-- **Automation**: Lambda + Systems Manager
-- **Monitoring**: CloudWatch + Grafana
-- **Security**: IAM Boundary + WAF + Security Hub
-- **Networking**: VPC Peering + Transit Gateway
-- **Compute**: ECS (Docker)
+- **Automation**: Lambda + Systems Manager Fleet Manager
+- **Monitoring**: CloudWatch Metrics + Grafana Visualization
+- **Security**: IAM Boundaries + WAF Rules + Security Hub
+- **Networking**: Peered networks scaling into a Transit Gateway model
+- **Compute**: ECS (Dockerized applications)
 - **CI/CD**: CodePipeline
-- **Storage**: File Storage Gateway
-- **Cost**: Savings Plans + Cost Monitoring
+- **Cost**: AWS Budgets & Rightsizing analytics

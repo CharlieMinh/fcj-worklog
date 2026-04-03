@@ -1,35 +1,35 @@
 <!DOCTYPE html>
 <html lang="en" class="js csstransforms3d">
-  <head><script src="/fcj-workshop/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=fcj-workshop/livereload" data-no-instant defer></script>
+  <head><script src="/CharlieMinh/fcj-worklog.git/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=CharlieMinh/fcj-worklog.git/livereload" data-no-instant defer></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="generator" content="Hugo 0.156.0">
+    <meta name="generator" content="Hugo 0.159.2">
     <meta
   name="description"
   content=""
 />
-<meta name="author" content="vminhquang05@gmail.com" />
+<meta name="author" content="Phạm Văn Minh &lt;Phamvanminh150204@gmail.com&gt;" />
 
     <link rel="icon" href="../images/favicon.png" type="image/png">
 
     <title>Proposal :: Internship Report</title>
 
     
-    <link href="../css/nucleus.css?1774706685" rel="stylesheet">
-    <link href="../css/fontawesome-all.min.css?1774706685" rel="stylesheet">
-    <link href="../css/hybrid.css?1774706685" rel="stylesheet">
-    <link href="../css/featherlight.min.css?1774706685" rel="stylesheet">
-    <link href="../css/perfect-scrollbar.min.css?1774706685" rel="stylesheet">
-    <link href="../css/auto-complete.css?1774706685" rel="stylesheet">
-    <link href="../css/atom-one-dark-reasonable.css?1774706685" rel="stylesheet">
-    <link href="../css/theme.css?1774706685" rel="stylesheet">
-    <link href="../css/hugo-theme.css?1774706685" rel="stylesheet">
+    <link href="../css/nucleus.css?1775187386" rel="stylesheet">
+    <link href="../css/fontawesome-all.min.css?1775187386" rel="stylesheet">
+    <link href="../css/hybrid.css?1775187386" rel="stylesheet">
+    <link href="../css/featherlight.min.css?1775187386" rel="stylesheet">
+    <link href="../css/perfect-scrollbar.min.css?1775187386" rel="stylesheet">
+    <link href="../css/auto-complete.css?1775187386" rel="stylesheet">
+    <link href="../css/atom-one-dark-reasonable.css?1775187386" rel="stylesheet">
+    <link href="../css/theme.css?1775187386" rel="stylesheet">
+    <link href="../css/hugo-theme.css?1775187386" rel="stylesheet">
     
-    <link href="../css/theme-workshop.css?1774706685" rel="stylesheet">
+    <link href="../css/theme-workshop.css?1775187386" rel="stylesheet">
     
     
 
-    <script src="../js/jquery-3.3.1.min.js?1774706685"></script>
+    <script src="../js/jquery-3.3.1.min.js?1775187386"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -91,14 +91,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../js/lunr.min.js?1774706685"></script>
-<script type="text/javascript" src="../js/auto-complete.js?1774706685"></script>
+<script type="text/javascript" src="../js/lunr.min.js?1775187386"></script>
+<script type="text/javascript" src="../js/auto-complete.js?1775187386"></script>
 <script type="text/javascript">
     
-        var baseurl = "http:\/\/localhost:1313\/fcj-workshop\/";
+        var baseurl = "http:\/\/localhost:1313\/CharlieMinh\/fcj-worklog.git\/";
     
 </script>
-<script type="text/javascript" src="../js/search.js?1774706685"></script>
+<script type="text/javascript" src="../js/search.js?1775187386"></script>
  
   </div>
 
@@ -932,7 +932,7 @@
                 <option
                   id="en"
                   value="/2-proposal/"
-                  data-path="fcj-workshop/2-proposal/"
+                  data-path="CharlieMinh/fcj-worklog.git/2-proposal/"
                   selected
                 >
                   English
@@ -941,7 +941,7 @@
                 <option
                   id="vi"
                   value="/vi/2-proposal/"
-                  data-path="fcj-workshop/vi/2-proposal/"
+                  data-path="CharlieMinh/fcj-worklog.git/vi/2-proposal/"
                 >
                   Tiếng Việt
                 </option>
@@ -1068,9 +1068,9 @@
   <ul>
     <li>
       <ul>
-        <li><a href="#1-executive-summary">1. Executive Summary</a></li>
-        <li><a href="#2-problem-statement">2. Problem Statement</a></li>
-        <li><a href="#3-solution-architecture">3. Solution Architecture</a></li>
+        <li><a href="#1-the-big-picture">1. The Big Picture</a></li>
+        <li><a href="#2-the-challenge-we-face">2. The Challenge We Face</a></li>
+        <li><a href="#3-how-it-works-the-architecture">3. How It Works: The Architecture</a></li>
         <li><a href="#4-technical-implementation">4. Technical Implementation</a></li>
         <li><a href="#5-timeline--milestones">5. Timeline &amp; Milestones</a></li>
         <li><a href="#6-budget-estimation">6. Budget Estimation</a></li>
@@ -1103,78 +1103,63 @@
 
 
 
-	<h1 id="ev-charging-station-management-system">EV Charging Station Management System</h1>
-<h1 id="smart-full-stack-platform-for-ev-charging-operations-and-digital-payments">Smart Full-Stack Platform for EV Charging Operations and Digital Payments</h1>
-<h3 id="1-executive-summary">1. Executive Summary</h3>
-<p>The EV Charging Station Management System is a full-stack platform designed to support the complete operational lifecycle of electric vehicle charging services, covering both <strong>backend operations</strong> and <strong>frontend user interaction layers</strong>.</p>
-<p>The system manages core processes such as station discovery, time-slot scheduling, booking confirmation, charging session tracking, invoice generation, payment processing, and driver compliance handling within a unified architecture.</p>
-<p>On the backend side, the platform is built using Spring Boot and integrated with cloud-based infrastructure. On the frontend side, it provides a role-based web application supporting drivers, staff, and administrators with tailored interfaces and workflows.</p>
-<p>The frontend communicates with the backend through a standardized API layer using Axios with JWT authentication, covering multiple domains such as authentication, station discovery, booking, charging session, invoice/payment, notification, and reporting.</p>
-<p>The platform integrates with VNPay for payments, AWS S3 and CloudFront for frontend hosting and delivery, Amazon RDS for SQL Server for data persistence, AWS Map for geolocation services, and SMTP-based services for notifications.</p>
-<p>This solution enables EV charging operators to digitize operations, improve efficiency, standardize workflows, and deliver a seamless end-to-end user experience.</p>
+	<h1 id="proposal-a-smart-platform-for-ev-charging">Proposal: A Smart Platform for EV Charging</h1>
+<h3 id="1-the-big-picture">1. The Big Picture</h3>
+<p>I am proposing a modern, all-in-one software platform to streamline how we manage our electric vehicle (EV) charging stations. This system will handle everything from the moment a driver books a spot to the final payment, making the entire process digital and efficient.</p>
+<p>It’s designed for everyone involved:</p>
+<ul>
+<li><strong>Drivers</strong> get an easy-to-use app to find stations, book times, and pay.</li>
+<li><strong>Our Staff</strong> get powerful tools to manage operations smoothly.</li>
+<li><strong>Administrators</strong> get a full overview to monitor and control the entire network.</li>
+</ul>
+<p>This platform connects our user-facing app with a robust backend system, all running on reliable cloud technology. By integrating with trusted services like VNPay for payments and AWS for infrastructure, we can deliver a seamless, professional experience that sets us apart.</p>
 <hr>
-<h3 id="2-problem-statement">2. Problem Statement</h3>
-<h4 id="whats-the-problem">What&rsquo;s the Problem?</h4>
-<p>As EV adoption grows, operators face increasing complexity not only in backend operations but also in frontend user flows and system integration.</p>
-<p>Key challenges include:</p>
+<h3 id="2-the-challenge-we-face">2. The Challenge We Face</h3>
+<p>As more people switch to EVs, managing our charging stations with manual or outdated systems is becoming a major bottleneck.</p>
+<p>Current challenges include:</p>
 <ul>
-<li>Limited visibility into real-time slot availability</li>
-<li>Inefficient booking and session workflows</li>
-<li>Delays in billing and payment reconciliation</li>
-<li>Weak enforcement of operational policies</li>
-<li>Fragmented frontend-backend integration</li>
-<li>Inconsistent user experience across roles</li>
-<li>Heavy dependency on browser storage for workflow handling</li>
-<li>Lack of standardized API integration across frontend modules</li>
+<li>Drivers can&rsquo;t easily see which charging spots are free.</li>
+<li>The booking and payment process is often clunky and slow.</li>
+<li>It&rsquo;s hard to enforce rules, like when a car overstays its welcome.</li>
+<li>Our internal systems don&rsquo;t talk to each other, creating data silos and inefficiency.</li>
+<li>The user experience is inconsistent, leading to frustration for both drivers and our staff.</li>
 </ul>
-<p>On the frontend side, additional technical issues arise:</p>
-<ul>
-<li>Business logic scattered across page components</li>
-<li>Inconsistent API calling patterns</li>
-<li>Lack of centralized server-state management</li>
-<li>Performance bottlenecks due to polling and large bundles</li>
-<li>Navigation inconsistencies and hard page reloads</li>
-</ul>
-<p>Without a unified full-stack architecture, the system becomes difficult to scale, maintain, and extend.</p>
+<p>Without a unified platform, we risk losing customers to competitors and struggling with high operational costs.</p>
 <hr>
-<h4 id="the-solution">The Solution</h4>
-<p>The proposed solution is a <strong>full-stack EV charging management platform</strong> that standardizes both backend and frontend architecture.</p>
-<p>It provides:</p>
+<h4 id="the-solution-a-unified-digital-platform">The Solution: A Unified Digital Platform</h4>
+<p>My proposal is to build a single, smart platform that solves these problems by connecting everything and everyone.</p>
+<p>This platform will provide:</p>
 <ul>
-<li>Centralized backend for operational logic and data processing</li>
-<li>Role-based frontend architecture for driver, staff, and admin workflows</li>
-<li>Unified API communication layer between frontend and backend</li>
-<li>Structured domain-based modules (auth, booking, charging, payment, etc.)</li>
-<li>Reduced reliance on browser storage through better state management</li>
-<li>Improved performance through modular frontend architecture</li>
+<li><strong>For Drivers</strong>: A simple, modern web app for booking, managing charging sessions, and paying securely.</li>
+<li><strong>For Operations</strong>: A centralized dashboard for our staff to monitor station status, manage bookings, and handle any issues in real-time.</li>
+<li><strong>For the Business</strong>: A scalable system that automates billing, tracks revenue, and provides valuable data for future growth.</li>
 </ul>
-<p>Key capabilities include:</p>
+<p>Key features include:</p>
 <ul>
-<li>User authentication and role-based authorization</li>
-<li>Booking and slot reservation workflows</li>
-<li>Charging session lifecycle management</li>
-<li>Invoice generation and billing</li>
-<li>VNPay payment integration</li>
-<li>Loyalty and compliance management</li>
-<li>Cloud-based frontend delivery via S3 + CloudFront</li>
-<li>API routing via Nginx</li>
-<li>Map integration via AWS Map</li>
-<li>Automated scheduling and background processing</li>
+<li>Real-time station availability and booking.</li>
+<li>Automated invoicing and digital payments with VNPay.</li>
+<li>A loyalty system to reward repeat customers.</li>
+<li>Smart alerts for our team to manage the network effectively.</li>
 </ul>
 <hr>
-<h4 id="benefits-and-return-on-investment">Benefits and Return on Investment</h4>
-<p>The full-stack platform delivers both technical and business value:</p>
+<h4 id="the-payoff-why-this-matters">The Payoff: Why This Matters</h4>
+<p>Investing in this platform will deliver significant returns:</p>
 <ul>
-<li><strong>Higher station utilization</strong> through optimized booking workflows</li>
-<li><strong>Improved UX</strong> with consistent frontend behavior and faster interactions</li>
-<li><strong>Reduced technical debt</strong> through standardized architecture</li>
-<li><strong>Operational efficiency</strong> via automation and integration</li>
-<li><strong>Scalability</strong> across multiple stations and increasing users</li>
-<li><strong>Better maintainability</strong> with domain-based frontend and backend modules</li>
-<li><strong>Improved reliability</strong> by reducing client-side dependency on session/local storage</li>
+<li><strong>Happier Customers</strong>: A smooth, predictable experience will keep drivers coming back.</li>
+<li><strong>Increased Revenue</strong>: Optimized scheduling means more cars can be charged per day.</li>
+<li><strong>Lower Costs</strong>: Automating tasks reduces the need for manual intervention and administrative overhead.</li>
+<li><strong>Future-Ready</strong>: A modern, scalable architecture allows us to easily add more stations and features as we grow.</li>
+<li><strong>Better Decisions</strong>: Centralized data gives us the insights we need to run the business more effectively.</li>
 </ul>
 <hr>
-<h3 id="3-solution-architecture">3. Solution Architecture</h3>
+<h3 id="3-how-it-works-the-architecture">3. How It Works: The Architecture</h3>
+<p>The system is built with a modern, multi-layered architecture to ensure it is reliable, secure, and easy to maintain.</p>
+<ul>
+<li><strong>Frontend</strong>: A user-friendly web application that drivers and staff interact with.</li>
+<li><strong>Backend</strong>: The &ldquo;brain&rdquo; of the operation, handling all business logic, payments, and data.</li>
+<li><strong>Cloud Infrastructure</strong>: Hosted on Amazon Web Services (AWS) for world-class reliability and scalability.</li>
+</ul>
+<p>This clear separation ensures that we can update the user interface without disrupting backend operations, and vice-versa, making the entire system more robust and adaptable for the future.</p>
 <p>The platform follows a <strong>full-stack layered architecture</strong> with clear separation between frontend, backend, and data layers.</p>
 <p>End users access the frontend via CloudFront, which serves static assets from Amazon S3. The frontend communicates with backend APIs through a centralized Axios client with JWT authentication. API requests are routed via Nginx to the Spring Boot backend. Data is stored in Amazon RDS for SQL Server.</p>
 <p><img src="../images/2-Proposal/aws-ev-architecture.png" alt="EV Charging System Architecture"></p>
@@ -2225,19 +2210,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../js/clipboard.min.js?1774706685"></script>
-    <script src="../js/perfect-scrollbar.min.js?1774706685"></script>
-    <script src="../js/perfect-scrollbar.jquery.min.js?1774706685"></script>
-    <script src="../js/jquery.sticky.js?1774706685"></script>
-    <script src="../js/featherlight.min.js?1774706685"></script>
-    <script src="../js/highlight.pack.js?1774706685"></script>
+    <script src="../js/clipboard.min.js?1775187386"></script>
+    <script src="../js/perfect-scrollbar.min.js?1775187386"></script>
+    <script src="../js/perfect-scrollbar.jquery.min.js?1775187386"></script>
+    <script src="../js/jquery.sticky.js?1775187386"></script>
+    <script src="../js/featherlight.min.js?1775187386"></script>
+    <script src="../js/highlight.pack.js?1775187386"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../js/modernizr.custom-3.6.0.js?1774706685"></script>
-    <script src="../js/learn.js?1774706685"></script>
-    <script src="../js/hugo-learn.js?1774706685"></script>
+    <script src="../js/modernizr.custom-3.6.0.js?1775187386"></script>
+    <script src="../js/learn.js?1775187386"></script>
+    <script src="../js/hugo-learn.js?1775187386"></script>
 
-    <link href="../mermaid/mermaid.css?1774706685" rel="stylesheet" />
-    <script src="../mermaid/mermaid.js?1774706685"></script>
+    <link href="../mermaid/mermaid.css?1775187386" rel="stylesheet" />
+    <script src="../mermaid/mermaid.js?1775187386"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

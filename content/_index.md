@@ -9,11 +9,11 @@ chapter: false
 
 ### Student Information:
 
-&emsp; **Full Name:** Vu Minh Quang
+&emsp; **Full Name:** Pham Van Minh
 
-&emsp; **Phone Number:** 0378554725
+&emsp; **Phone Number:** 0386260728
 
-&emsp; **Email:** vminhquang05@gmail.com
+&emsp; **Email:** phamvanminh150204@gmail.com
 
 &emsp; **University:** FPT Univeristy
 
